@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMProduction | Creating Your Cinematic Vision Into Reality</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #000000;
+            --accent: #D4AF37; /* Champagne Gold */
+            --text-main: #FFFFFF;
+            --text-dim: #A0A0A0;
+            --card-bg: #0A0A0A;
+            --border: #1A1A1A;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background-color: var(--bg); 
+            color: var(--text-main); 
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #111 0%, #000 100%);
+            padding: 20px;
+        }
+
+        .logo-main {
+            width: 450px;
+            max-width: 90%;
+            filter: invert(1);
+            margin-bottom: 30px;
+            animation: fadeIn 2s ease;
+        }
+
+        .hero h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.2rem;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-style: italic;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--text-dim);
+        }
+
+        /* --- BRAND STORY SECTION --- */
+        .section-padding { padding: 120px 20px; max-width: 1100px; margin: 0 auto; }
+        
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .brand-statement h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .brand-statement p {
+            font-size: 1.1rem;
+            color: var(--text-dim);
+            margin-bottom: 20px;
+        }
+
+        .gold-text { color: var(--accent); font-weight: 600; }
+
+        /* --- VIDEO PORTFOLIO (THE 3 VIDEOS) --- */
+        .portfolio-title {
+            text-align: center;
+            font-family: 'Syne', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            letter-spacing: 5px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .video-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            aspect-ratio: 9/16;
+            position: relative;
+            overflow: hidden;
+            transition: 0.5s ease;
+        }
+
+        .video-card:hover {
+            border-color: var(--accent);
+            transform: scale(1.02);
+        }
+
+        .video-card iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* --- SERVICES --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 60px;
+        }
+
+        .service-item {
+            padding: 40px;
+            border: 1px solid var(--border);
+            background: #050505;
+            transition: 0.3s;
+        }
+
+        .service-item:hover { background: #111; }
+
+        .service-item h3 {
+            font-family: 'Syne', sans-serif;
+            color: var(--accent);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+        }
+
+        /* --- BUTTONS --- */
+        .cta-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 20px 50px;
+            background: transparent;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            text-decoration: none;
+            font-family: 'Syne', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            transition: 0.4s;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent);
+            color: #000;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 100px 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .footer-logo { width: 150px; filter: invert(1); margin-bottom: 20px; opacity: 0.5; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+            .story-grid { grid-template-columns: 1fr; text-align: center; }
+            .brand-statement h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <img src="https://i.postimg.cc/mD8zM0mC/Creating-Your-Cinematic-Vision-Into-Reality-copy-png.png" alt="TMProduction" class="logo-main">
+        <h1>TMProduction</h1>
+        <p>"Creating Your Cinematic Vision Into Reality"</p>
+    </section>
+
+    <section class="section-padding">
+        <div class="story-grid">
+            <div class="brand-statement">
+                <h2>Born and built in <span class="gold-text">Curaçao.</span></h2>
+                <p>TMProduction, also known as <span class="gold-text">TMP</span>, stands for The Magdalena Production. We are more than a video business; we are a creative brand built to turn real life into cinema.</p>
+                <p>We don’t just film content. We create visuals with emotion, power, and style—the kind of quality that makes brands look expensive.</p>
+            </div>
+            <div style="border: 1px solid var(--accent); padding: 40px;">
+                <h3 style="font-family: 'Syne'; margin-bottom: 20px;">OUR MISSION</h3>
+                <p style="color: var(--text-dim);">To bring international level visuals to Curaçao. To raise the standard. To prove that content made on the island can look just as powerful as content made anywhere else in the world.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <h2 class="portfolio-title">Selected Works</h2>
+        <div class="video-grid">
+            <div class="video-card">
+                <iframe src="https://www.youtube.com/embed/jqsnbv39gNY"></iframe>
+            </div>
+            <div class="video-card">
+                <iframe src="https://www.youtube.com/embed/D-F4r3UeV4c"></iframe>
+            </div>
+            <div class="video-card">
+                <iframe src="https://www.youtube.com/embed/7Xi9TJVfnpM"></iframe>
+            </div>
+        </div>
+        <center>
+            <a href="https://youtube.com/@TMProductionCW" class="cta-btn">View Full YouTube Channel</a>
+        </center>
+    </section>
+
+    <section class="section-padding" style="background: #020202;">
+        <h2 class="portfolio-title">Our Expertise</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <h3>Brand Promos</h3>
+                <p>High-end image building to attract premium clients.</p>
+            </div>
+            <div class="service-item">
+                <h3>Social Media Reels</h3>
+                <p>Modern, clean, and high-converting short-form content.</p>
+            </div>
+            <div class="service-item">
+                <h3>Automotive Cinema</h3>
+                <p>Luxury car visuals with strong pacing and dramatic shots.</p>
+            </div>
+            <div class="service-item">
+                <h3>Maritime & Water</h3>
+                <p>Specialized boat content including energy and luxury on water.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="text-align: center;">
+        <h2 style="font-family: 'Syne'; font-size: 2.5rem; margin-bottom: 20px;">Ready to make content that looks <span class="gold-text">expensive?</span></h2>
+        <p style="color: var(--text-dim); max-width: 600px; margin: 0 auto;">Every client comes to us with a vision. Our job is to bring it to life in the cleanest, most cinematic way possible.</p>
+        <a href="mailto:tmproductioncuracao@gmail.com" class="cta-btn">Book Your Project</a>
+    </section>
+
+    <footer>
+        <img src="https://i.postimg.cc/mD8zM0mC/Creating-Your-Cinematic-Vision-Into-Reality-copy-png.png" class="footer-logo" alt="TMP">
+        <p>THE MAGDALENA PRODUCTION &copy; 2026</p>
+        <p style="color: var(--accent); font-size: 0.5rem; margin-top: 10px;">EST. 12 FEB 2026 | CURAÇAO</p>
+    </footer>
+
+</body>
+</html>
